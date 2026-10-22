@@ -20,7 +20,7 @@ app.use(express.urlencoded({ extended: true }));
 app.get('/', (req, res) => {
   res.json({
     success: true,
-    message: 'Hewett Lost & Found API is running 🚀',
+    message: 'Lost & Found API is running 🚀',
     timestamp: new Date().toISOString(),
   });
 });
@@ -39,7 +39,7 @@ app.use((req, res) => {
 });
 
 // ============ GLOBAL ERROR HANDLER ============
-app.use((err, req, res, next) => {
+app.use((err, req, res, _next) => {
   console.error('❌ Error:', err.message);
 
   if (err.code === 'LIMIT_FILE_SIZE') {

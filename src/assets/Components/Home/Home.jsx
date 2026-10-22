@@ -3,10 +3,10 @@ import "./Home.css";
 
 const campusLocations = [
   {
-    id: "hewett-polytechnic",
-    name: "Hewett Polytechnic",
+    id: "community",
+    name: "Lost & Found Community",
     city: "Lucknow",
-    description: "Browse lost and found reports from the Hewett Polytechnic community.",
+    description: "Browse lost and found reports shared by your community.",
     imageUrl: "",
   },
 ];
@@ -32,7 +32,7 @@ const LocationCard = ({ location }) => {
         <span className="location-city">{location.city}</span>
       </div>
       <div className="location-card-content">
-        <span className="location-card-label">CAMPUS LOCATION</span>
+        <span className="location-card-label">COMMUNITY LOCATION</span>
         <h3>{location.name}</h3>
         <p>{location.description}</p>
         {isExpanded && (
@@ -66,7 +66,7 @@ const CampusLocations = () => {
         <div>
           <span className="eyebrow">FIND IT NEAR YOU</span>
           <h2 id="campus-locations-title">Campus locations</h2>
-          <p>Choose an institute to explore its lost and found community.</p>
+          <p>Choose a location to explore its lost and found community.</p>
         </div>
         {campusLocations.length > 1 && (
           <div className="location-slider-controls" aria-label="Scroll campus locations">

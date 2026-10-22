@@ -57,7 +57,7 @@ const SPanel = ({
       <div className="panel-content">
         <a className="panel-brand" href="#home" onClick={onHome} aria-label="Home">
           <span className="panel-brand-icon"><Icon name="brand" size={22} /></span>
-          <span className="panel-label">Losyt$found</span>
+          <span className="panel-label">Lost &amp; Found</span>
         </a>
         <button
           className="panel-toggle"

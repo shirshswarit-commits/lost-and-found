@@ -18,9 +18,9 @@ const Nav = ({
 }) => {
   return (
     <header className="topbar">
-      <a className="logo" href="#home" onClick={onHome} aria-label="Losyt$found home">
+      <a className="logo" href="#home" onClick={onHome} aria-label="Lost & Found home">
         <span className="logo-mark"><Icon name="brand" size={22} /></span>
-        <span><strong>Losyt$found</strong></span>
+        <span><strong>Lost &amp; Found</strong></span>
       </a>
       <div className="nav-links">
         <a href="#home" onClick={onHome}><Icon name="home" size={17} /><span>Home</span></a>

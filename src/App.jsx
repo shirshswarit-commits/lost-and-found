@@ -74,7 +74,7 @@ const getReadablePanel = (hex) => {
 
 const readStoredAuth = () => {
   try {
-    const savedAuth = window.localStorage.getItem('hewett-auth') || window.sessionStorage.getItem('hewett-auth')
+    const savedAuth = window.localStorage.getItem('lost-found-auth') || window.sessionStorage.getItem('lost-found-auth')
     const auth = savedAuth ? JSON.parse(savedAuth) : null
     return auth?.token ? auth : null
   } catch {
@@ -98,11 +98,11 @@ function App() {
   const [itemsError, setItemsError] = useState('')
   const isAdmin = hasAdminAccess(auth?.user)
   const [themeColor, setThemeColor] = useState(() => {
-    const savedColor = window.localStorage.getItem('hewett-theme-color')
+    const savedColor = window.localStorage.getItem('lost-found-theme-color')
     return /^#[\da-f]{6}$/i.test(savedColor || '') ? savedColor : '#56375f'
   })
   useEffect(() => {
-    window.localStorage.setItem('hewett-theme-color', themeColor)
+    window.localStorage.setItem('lost-found-theme-color', themeColor)
   }, [themeColor])
 
   useEffect(() => {
@@ -203,10 +203,10 @@ function App() {
     const updatedAuth = { ...auth, user }
     setAuth(updatedAuth)
     try {
-      const storage = window.localStorage.getItem('hewett-auth')
+      const storage = window.localStorage.getItem('lost-found-auth')
         ? window.localStorage
         : window.sessionStorage
-      storage.setItem('hewett-auth', JSON.stringify(updatedAuth))
+      storage.setItem('lost-found-auth', JSON.stringify(updatedAuth))
     } catch (error) {
       setItemsError(`Could not save your profile session: ${error.message}`)
     }
@@ -228,10 +228,10 @@ function App() {
       setPendingChatItem(null)
     }
     try {
-      window.localStorage.removeItem('hewett-auth')
-      window.sessionStorage.removeItem('hewett-auth')
+      window.localStorage.removeItem('lost-found-auth')
+      window.sessionStorage.removeItem('lost-found-auth')
       const storage = remember ? window.localStorage : window.sessionStorage
-      storage.setItem('hewett-auth', JSON.stringify(authState))
+      storage.setItem('lost-found-auth', JSON.stringify(authState))
     } catch (error) {
       setItemsError(`Could not save your sign-in session: ${error.message}`)
     }
@@ -265,8 +265,8 @@ function App() {
   const logout = () => {
     setAuth(null)
     setActivePage('home')
-    window.localStorage.removeItem('hewett-auth')
-    window.sessionStorage.removeItem('hewett-auth')
+    window.localStorage.removeItem('lost-found-auth')
+    window.sessionStorage.removeItem('lost-found-auth')
   }
 
   const themeStyle = {

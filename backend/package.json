@@ -1,14 +1,14 @@
 {
-  "name": "hewett-lost-found-backend",
+  "name": "lost-and-found-backend",
   "version": "1.0.0",
-  "description": "Backend API for Hewett Polytechnic Lost & Found",
+  "description": "Backend API for the Lost & Found app",
   "main": "server.js",
   "type": "module",
   "scripts": {
     "start": "node server.js",
     "dev": "nodemon server.js"
   },
-  "keywords": ["lost-found", "hewett", "supabase", "express"],
+  "keywords": ["lost-found", "supabase", "express"],
   "author": "Ayush",
   "license": "ISC",
   "dependencies": {

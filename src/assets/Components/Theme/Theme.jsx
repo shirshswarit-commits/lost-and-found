@@ -59,7 +59,7 @@ const Theme = ({ color, onColorChange }) => (
       <div className="theme-preview" aria-label="Preview of selected theme">
         <div className="theme-preview-top">
           <span className="theme-preview-mark" />
-          <span>Losyt$found</span>
+          <span>Lost &amp; Found</span>
           <span className="theme-preview-link">Home</span>
         </div>
         <div className="theme-preview-content">

@@ -6,7 +6,7 @@ const Terms = () => (
     <h1 id="terms-title">Terms &amp; Conditions</h1>
     <p className="terms-updated">Please review these guidelines before using the service.</p>
     <p>
-      Losyt$found helps campus community members report and recover lost
+      Lost &amp; Found helps community members report and recover lost
       belongings. By using this service, you agree to follow these terms and
       the rules of your campus.
     </p>

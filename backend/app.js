@@ -15,7 +15,7 @@ app.use(express.urlencoded({ extended: true }));
 app.get('/', (req, res) => {
   res.json({
     success: true,
-    message: 'Hewett Lost & Found API is running',
+    message: 'Lost & Found API is running',
     timestamp: new Date().toISOString(),
   });
 });

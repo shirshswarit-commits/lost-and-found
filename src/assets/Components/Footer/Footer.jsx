@@ -7,7 +7,7 @@ const Foot = ({ onReport }) => {
     <footer className="site-footer" id="contact">
       <div className="footer-brand">
         <span className="logo-mark"><Icon name="brand" size={20} /></span>
-        <span><strong>Losyt$found</strong></span>
+        <span><strong>Lost &amp; Found</strong></span>
       </div>
       <p>Helping our campus community reunite with what matters.</p>
       <a className="footer-contact" href="#report-item" onClick={onReport}>
@@ -15,7 +15,7 @@ const Foot = ({ onReport }) => {
         <span>Report a lost or found item</span>
       </a>
       <span className="footer-copyright">
-        &copy; Hewett Polytechnic
+        &copy; Lost &amp; Found
       </span>
     </footer>
   );
