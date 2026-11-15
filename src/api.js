@@ -17,7 +17,7 @@ const request = async (path, { token, ...options } = {}) => {
     const message = result.message || `Request failed (${response.status}).`;
     if (path.startsWith("/chat/") && /chat_threads|chat_messages|schema cache/i.test(message)) {
       throw new Error(
-        "Chat tables are not set up in Supabase yet. Run backend/supabase/migrations/20261020_item_chat.sql in the Supabase SQL Editor, then retry.",
+        "The chat database schema is missing or outdated. Run backend/supabase/migrations/20261110_chat_schema_upgrade.sql in the Supabase SQL Editor. If the chat tables do not exist yet, run 20261020_item_chat.sql first.",
       );
     }
     throw new Error(message);
